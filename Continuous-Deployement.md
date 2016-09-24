@@ -17,7 +17,7 @@ The diagram show that tests are run at each stage.
 The fast tests are run sooner, leaving the slower tests until later in the process.
 
 Although locally we run the tests using only a single browser or PhantomJS,
-remotely we use [BrowserStack](https://www.browserstack.com/) to ensure that all browsers are covered.
+remotely we use [BrowserStack](https://www.browserstack.com/) to ensure that all browsers are covered.  Being able to test all browsers means we really don't have to do any manual testing. 🎉
 
 We are also utilising [Heroku](https://www.heroku.com/) to test the deployed code on `pre-prod`. 
 This step is massively important and once on pre-prod, the code and app looks **exactly** the same as it would do on prod.
