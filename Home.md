@@ -1,4 +1,4 @@
-After trying, and sometimes failing, to implement ideas I had seen on other Start-Apps I decided to write my own, unique type of starter-app.
+After trying, and sometimes failing, to implement ideas I had seen on other Starter-Apps I decided to write my own, unique type of starter-app.  React-lego was born to help put the building blocks together.
 
 ## Existing Starter apps not good enough, eh?
 
