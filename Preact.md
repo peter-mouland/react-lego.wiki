@@ -6,7 +6,8 @@ Preact-router was subbed in for react-router and it actually feels more like the
 
 ## Comparison
 
-The client-side only app, using React, comes in at **258kb** (73.12KB gzipped); 
-using Preact, comes in at **76kb** (21.96KB gzipped). 
+The client-side only app, 
+ * using React, comes in at **258kb** (73.12KB gzipped); 
+ * using Preact, comes in at **76kb** (21.96KB gzipped). 
 
 Preact reduced the code by 70%.  nice.
